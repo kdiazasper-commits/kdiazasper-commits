@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Location: Atlanta, Gorgia, USA
+
+My Favorite Fluorophore/Metal-Isotope: Luminol
+
+Previous Coding Experience: Very minimal 
+
+What I Hope to Get From This Course: A faster way to match FlowSOM clusters to their likely cell type.
+
